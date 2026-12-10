@@ -1,3 +1,4 @@
+name: Deploy
 on:   #eseguita quando pusha sul branch master
   push:
     branches: [main]
