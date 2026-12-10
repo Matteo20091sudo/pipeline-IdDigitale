@@ -1,6 +1,6 @@
 on:   #eseguita quando pusha sul branch master
   push:
-    branches: [master]
+    branches: [main]
 
 permissions:
   contents: read  #diamo alla pipeline l'autorizzazione di leggere i contenuti
