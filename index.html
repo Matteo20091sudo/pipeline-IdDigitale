@@ -1,11 +1,189 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>pipeline-identita-digitale</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identità digitale: usala con la testa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    prova
+  <nav class="w3-bar w3-top menu" aria-label="Menu principale">
+    <a class="w3-bar-item w3-button" href="#cose">Cos’è</a>
+    <a class="w3-bar-item w3-button" href="#procontro">Pro e contro</a>
+    <a class="w3-bar-item w3-button" href="#social">Social</a>
+    <a class="w3-bar-item w3-button" href="#difesa">Truffe</a>
+    <a class="w3-bar-item w3-button" href="#gioco">Gioco</a>
+    <a class="w3-bar-item w3-button" href="#fonti">Fonti</a>
+  </nav>
+
+  <header class="testata">
+    <canvas id="pioggia" aria-hidden="true"></canvas>
+    <div class="w3-content w3-padding-64 w3-container">
+      <h1>Identità digitale: usala con la testa</h1>
+      <p>È utile, ma devi conoscerne opportunità e rischi.</p>
+      <a class="w3-button bottone" href="#gioco">Mettiti alla prova</a>
+    </div>
+  </header>
+
+  <main class="w3-content w3-container">
+    <section id="cose">
+      <h2>Che cos’è?</h2>
+      <p>È l’insieme degli strumenti con cui dimostri chi sei online e accedi ai servizi digitali.</p>
+      <div class="w3-row-padding w3-stretch">
+        <div class="w3-half"><div class="w3-container scheda">
+          <h3>SPID</h3>
+          <p>Sistema Pubblico di Identità Digitale: credenziali personali rilasciate da gestori autorizzati.</p>
+        </div></div>
+        <div class="w3-half"><div class="w3-container scheda">
+          <h3>CIE</h3>
+          <p>Carta d’Identità Elettronica: il documento con microchip, che serve anche per accedere online.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="come">
+      <h2>Come funziona un accesso</h2>
+      <ol>
+        <li>Sul sito del servizio scegli “Entra con SPID” o “Entra con CIE”.</li>
+        <li>Dimostri che sei tu, per esempio con password, app o codice PIN.</li>
+        <li>Controlli quali dati vengono condivisi e dai il consenso.</li>
+      </ol>
+      <p>SPID ha tre livelli di sicurezza: il primo usa nome utente e password, il secondo aggiunge un codice o un’app, il terzo richiede anche un dispositivo fisico.</p>
+      <h3>SPID e CIE a confronto</h3>
+      <div class="w3-responsive">
+        <table class="w3-table w3-bordered">
+          <tbody>
+          <tr><th scope="col">Domanda</th><th scope="col">SPID</th><th scope="col">CIE</th></tr>
+          <tr><th scope="row">Che cos’è?</th><td>Credenziali digitali</td><td>Documento fisico con credenziali</td></tr>
+          <tr><th scope="row">Chi la rilascia?</th><td>Gestori autorizzati</td><td>Lo Stato (Ministero dell’Interno)</td></tr>
+          <tr><th scope="row">Cosa serve?</th><td>Password e spesso app o codice</td><td>Carta, PIN e app CieID, secondo il livello</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="eta">
+      <h2>E se hai tra 15 e 18 anni?</h2>
+      <p>Puoi avere uno SPID per minorenni, ma deve richiederlo un genitore. I servizi disponibili dipendono dall’età e da chi li offre: per esempio il registro elettronico e, dai 14 anni, anche il Fascicolo sanitario e alcuni servizi INPS.</p>
+      <p>La CIE può essere rilasciata anche ai minorenni, ma per loro l’accesso online è per ora limitato ai servizi scolastici. Le regole cambiano: controlla sempre le fonti.</p>
+    </section>
+
+    <section id="procontro">
+      <h2>Pro e contro</h2>
+      <div class="w3-row-padding w3-stretch">
+        <div class="w3-half"><div class="w3-container scheda">
+          <h3>Vantaggi</h3>
+          <ul>
+            <li><strong>Comodità:</strong> usi i servizi da casa.</li>
+            <li><strong>Velocità:</strong> le pratiche durano meno.</li>
+            <li><strong>Sicurezza:</strong> l’autenticazione protegge gli accessi.</li>
+            <li><strong>Semplicità:</strong> una sola identità per molti servizi.</li>
+          </ul>
+        </div></div>
+        <div class="w3-half"><div class="w3-container scheda contro">
+          <h3>Svantaggi</h3>
+          <ul>
+            <li><strong>Privacy:</strong> i dati personali vanno protetti ancora meglio.</li>
+            <li><strong>Truffe:</strong> chi ruba le credenziali può entrare nei tuoi account.</li>
+            <li><strong>Esclusione:</strong> non tutti hanno competenze o strumenti.</li>
+            <li><strong>Dipendenza:</strong> un guasto tecnico può bloccare l’accesso.</li>
+          </ul>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="difesa">
+      <h2>Difenditi dalle truffe</h2>
+      <div class="w3-row-padding w3-stretch">
+        <div class="w3-half"><div class="w3-container scheda">
+          <h3>Da fare</h3>
+          <ul>
+            <li>Usa una password lunga e diversa dalle altre.</li>
+            <li>Scrivi tu l’indirizzo del sito invece di aprire link sospetti.</li>
+            <li>Se temi un furto, cambia la password e avvisa subito il gestore.</li>
+          </ul>
+        </div></div>
+        <div class="w3-half"><div class="w3-container scheda contro">
+          <h3>Da non fare</h3>
+          <ul>
+            <li>Non dare a nessuno password, PIN o codici ricevuti.</li>
+            <li>Non approvare accessi che non hai chiesto tu.</li>
+            <li>Non fidarti di messaggi che ti mettono fretta.</li>
+          </ul>
+        </div></div>
+      </div>
+      <h3>Un esempio</h3>
+      <p>Ricevi un SMS: “Il tuo SPID sarà bloccato oggi, clicca qui”. La fretta e il link sono due campanelli d’allarme. Non cliccare: apri da solo il sito ufficiale del tuo gestore e controlla.</p>
+    </section>
+
+    <section id="social">
+      <h2>SPID o CIE per entrare nei social?</h2>
+      <p>È un’ipotesi: qui non la presentiamo come una regola in vigore.</p>
+      <h3>Chi è favorevole dice</h3>
+      <p>Ci sarebbero meno account falsi e truffe, e chi fa cyberbullismo sarebbe più facile da identificare.</p>
+      <h3>La nostra posizione: no all’obbligo</h3>
+      <ul>
+        <li>I profili collegati all’identità reale potrebbero esporre più dati personali.</li>
+        <li>Si perderebbe la libertà di usare uno pseudonimo.</li>
+        <li>Identificare qualcuno non gli impedisce di insultare o minacciare.</li>
+        <li>Chi non ha SPID o CIE potrebbe restare escluso.</li>
+      </ul>
+      <p>Meglio segnalazioni efficaci, moderazione ed educazione digitale. SPID e CIE restano utili per i servizi che ne hanno bisogno.</p>
+      <h3>Cosa si può fare senza obbligo</h3>
+      <ul>
+        <li><strong>Segnalazioni più rapide:</strong> chi subisce insulti ottiene una risposta in fretta.</li>
+        <li><strong>Moderazione efficace:</strong> i social controllano e rimuovono i contenuti che violano le regole.</li>
+        <li><strong>Educazione digitale:</strong> a scuola si impara a proteggersi e a rispettare gli altri.</li>
+      </ul>
+    </section>
+
+    <section id="gioco">
+      <h2>La sfida</h2>
+      <div class="w3-container scheda">
+        <p id="domanda">Per giocare serve JavaScript.</p>
+        <div id="risposte"></div>
+        <p id="feedback" aria-live="polite"></p>
+        <p id="punteggio"></p>
+        <button type="button" id="avanti" class="w3-button bottone w3-margin-bottom" hidden>Avanti</button>
+      </div>
+    </section>
+
+    <section id="domande">
+      <h2>Domande frequenti</h2>
+      <details class="w3-container scheda">
+        <summary>SPID e CIE sono la stessa cosa?</summary>
+        <p>No. Entrambi ti identificano online, ma la CIE è anche un documento fisico.</p>
+      </details>
+      <details class="w3-container scheda">
+        <summary>Lo SPID è obbligatorio per usare i social?</summary>
+        <p>Qui ne parliamo come di un’ipotesi, non come di una regola in vigore.</p>
+      </details>
+      <details class="w3-container scheda">
+        <summary>Usare uno pseudonimo vuol dire essere intoccabili?</summary>
+        <p>No. Chi commette reati online può essere identificato con le indagini.</p>
+      </details>
+      <details class="w3-container scheda">
+        <summary>Posso prestare il mio SPID a un amico?</summary>
+        <p>No. L’identità è personale: chi la usa agisce a tuo nome.</p>
+      </details>
+    </section>
+
+    <section id="fonti">
+      <h2>Fonti</h2>
+      <ul>
+        <li><a href="https://www.agid.gov.it/it/piattaforme/spid">AgID: SPID</a></li>
+        <li><a href="https://www.cartaidentita.interno.gov.it/">Ministero dell’Interno: CIE</a></li>
+        <li><a href="https://www.pmi.it/card/spid-per-i-minori-come-attivarlo-e-a-cosa-serve">PMI.it: SPID per i minorenni</a></li>
+        <li><a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it">Regolamento europeo GDPR</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="w3-container w3-center w3-padding-24">
+    <p>Progetto di Educazione civica e TPSIT, di Ivan e Pirola. Il sito non raccoglie dati.</p>
+  </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
