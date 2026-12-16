@@ -39,7 +39,7 @@ jobs:
       # Stop if any <img> tag is missing an alt attribute
       - name: Check image alt attributes
         run: |
-          if grep -rnE "<img(?![^>]*\balt=)[^>]*>" --include="*.html" .; then
+          if grep -rnP "<img(?![^>]*\balt=)[^>]*>" --include="*.html" .; then
             echo "Image without alt attribute found: add alt text for accessibility"
             exit 1
           fi
