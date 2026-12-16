@@ -60,6 +60,7 @@ jobs:
         run: |
           test -z "$(find . -name '*.jpg' -size +500k)"
           test -z "$(find . -name '*.png' -size +500k)"
+          test -z "$(find . -name '*.webp' -size +500k)"
 
       # 3. Pack the site folder (here: the whole repo) into an archive for Pages
       - uses: actions/upload-pages-artifact@v3
