@@ -1,0 +1,70 @@
+name: Deploy to GitHub Pages
+
+# When to run: on every push to the main branch
+on:
+  push:
+    branches: [main]
+
+# What the workflow is allowed to do
+permissions:
+  contents: read   # read the repository files
+  pages: write     # publish to GitHub Pages
+  id-token: write  # prove to Pages that this deploy comes from this repo
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest   # a fresh virtual machine provided by GitHub
+    environment:             # Pages requires deploying to this environment
+      name: github-pages
+    steps:
+      # 1. Copy the repository files onto the virtual machine
+      - uses: actions/checkout@v4
+
+      # 2. Stop everything if placeholder text is left in the HTML files
+      - name: Check for placeholder text
+        run: |
+          if grep -rn -e "Lorem ipsum" -e "TODO" --include="*.html" .; then
+            echo "Placeholder text found: fix it before publishing"
+            exit 1
+          fi
+
+      # Stop if unwanted/sensitive files are present
+      - name: Check for unwanted files
+        run: |
+          if find . \( -name ".DS_Store" -o -name "Thumbs.db" -o -name ".env" -o -path "./node_modules/*" \) | grep -q .; then
+            echo "Unwanted or sensitive file detected: remove it before publishing"
+            exit 1
+          fi
+
+      # Stop if any <img> tag is missing an alt attribute
+      - name: Check image alt attributes
+        run: |
+          if grep -rnE "<img(?![^>]*\balt=)[^>]*>" --include="*.html" .; then
+            echo "Image without alt attribute found: add alt text for accessibility"
+            exit 1
+          fi
+
+      # Stop if the HTML contains errors
+      - name: Validate HTML
+        run: npx html-validate "**/*.html"
+
+      # Stop if a link in the HTML files is broken
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: "--no-progress './**/*.html'"
+          fail: true
+
+      # Stop if an image is bigger than 500 KB
+      - name: Check image size
+        run: |
+          test -z "$(find . -name '*.jpg' -size +500k)"
+          test -z "$(find . -name '*.png' -size +500k)"
+
+      # 3. Pack the site folder (here: the whole repo) into an archive for Pages
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      # 4. Publish that archive on GitHub Pages
+      - uses: actions/deploy-pages@v4

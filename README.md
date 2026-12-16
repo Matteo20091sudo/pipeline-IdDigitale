@@ -3,14 +3,19 @@
 Gruppo: Ivan e Pirola
 
 ## Scelte comunicative
+
 - **Target:** ragazzi tra 15 e 18 anni.
+
 - **Messaggio chiave:** l’identità digitale è utile, ma bisogna conoscerne opportunità e rischi.
+
 - **Tono e formato:** linguaggio semplice e diretto, stile Matrix, confronto pro/contro di identità digitale ed accesso ai social attraverso SPID e CIE e quiz.
 
 ## Sito
+
 HTML + W3.CSS (menu, griglia, pulsanti) + `css/style.css`. Il minigioco in `js/script.js` ha 8 domande, spiega ogni risposta, conta i punti e non raccoglie dati.
 
 ## Pipeline
+
 Prima di pubblicare il sito, il workflow esegue quattro controlli in fila. Se uno fallisce, il processo si ferma subito, i passaggi dopo non partono e il sito non viene aggiornato.
 
 Segnaposto: grep controlla i file HTML per vedere se ci sono ancora scritte come TODO o Lorem ipsum. Per provarlo, basta scrivere TODO dentro un paragrafo.
